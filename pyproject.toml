@@ -1,6 +1,6 @@
 [project]
 name = "memento-vaultsync"
-version = "0.1.0"
+version = "0.1.1"
 description = "CLI to automate Obsidian vaults synced with Syncthing and backed up to GitHub"
 readme = "README.md"
 authors = [
