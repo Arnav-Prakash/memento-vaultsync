@@ -66,6 +66,11 @@ runs.
 - Vault scaffolding writes `.stignore` before Syncthing registration so `.git/`
   stays local on each machine.
 
+## Collaborators
+
+- **Arnav Prakash** — Creator & maintainer
+- **Gemini (Google)** — AI collaborator
+
 ## License
 
 MIT
